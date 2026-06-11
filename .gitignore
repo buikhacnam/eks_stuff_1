@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+k8s/rendered/
+service-a/.venv/
+service-b/.venv/
